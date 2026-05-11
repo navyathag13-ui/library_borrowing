@@ -38,3 +38,8 @@ coverage.xml
 
 # Docker volumes
 postgres_data/
+
+# Tool metadata
+.claude/
+scratch/
+prompts/
